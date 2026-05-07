@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LEGÍTIMA DEFENSA RPG — Zona Traumática</title>
+  <meta name="description" content="Simulador RPG estilo Pokémon para aprender defensa legal de armas traumáticas en Colombia. 69 nodos, combate por turnos, 4 endings.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0a0a12;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow: hidden;
+      font-family: monospace;
+    }
+    #game-container {
+      width: 960px;
+      height: 640px;
+      max-width: 100vw;
+      max-height: 100vh;
+    }
+    canvas {
+      image-rendering: pixelated !important;
+      image-rendering: crisp-edges !important;
+    }
+  </style>
+</head>
+<body>
+  <div id="game-container"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
